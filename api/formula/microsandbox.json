@@ -9,17 +9,17 @@
   "license": "Apache-2.0",
   "homepage": "https://microsandbox.dev",
   "versions": {
-    "stable": "0.8.4",
+    "stable": "0.8.5",
     "head": null,
     "bottle": false
   },
   "urls": {
     "stable": {
-      "url": "https://github.com/superradcompany/microsandbox/releases/download/v0.8.4/microsandbox-darwin-aarch64.tar.gz",
+      "url": "https://github.com/superradcompany/microsandbox/releases/download/v0.8.5/microsandbox-darwin-aarch64.tar.gz",
       "tag": null,
       "revision": null,
       "using": null,
-      "checksum": "2fb3b4ef8f7b5564f9558f2e93a647f3aee23ed20eb63558717bd0509ee8f569"
+      "checksum": "5dc0644162ea8793f9e6e37c5162315d7b727f0adbf4019147f7734d191fdbe9"
     }
   },
   "patches": [],
@@ -70,6 +70,6 @@
   "tap_git_head": "HEAD",
   "ruby_source_path": "Formula/microsandbox.rb",
   "ruby_source_checksum": {
-    "sha256": "499359cfe742ca6dc55ac23c54f3bc336fc1973c2cd104ae4911c88d49e89a34"
+    "sha256": "a57a56673c1e85fa2c0a8730e0a2cb17c0f271b10a58f5359561ad538f4348c9"
   }
 }
