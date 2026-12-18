@@ -12,13 +12,17 @@ class Microsandbox < Formula
   LIBKRUNFW_ABI = "5"
 
   on_macos do
+    depends_on arch: :arm64
+
     on_arm do
       url "https://github.com/superradcompany/microsandbox/releases/download/v#{version}/microsandbox-darwin-aarch64.tar.gz"
       sha256 "a90bae3a2708dc8cd0c400bccbaa0d701dddfd878658489c6e18c11991e223c9"
     end
 
     on_intel do
-      odie "microsandbox requires Apple Silicon (M1+). x86_64 macOS is not supported."
+      # Keep a URL for Intel tag evaluation; the requirement prevents installation.
+      url "https://github.com/superradcompany/microsandbox/releases/download/v#{version}/microsandbox-darwin-aarch64.tar.gz"
+      sha256 "2fb3b4ef8f7b5564f9558f2e93a647f3aee23ed20eb63558717bd0509ee8f569"
     end
   end
 
