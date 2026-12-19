@@ -4,7 +4,7 @@
 class Microsandbox < Formula
   desc "Spins up lightweight VMs in milliseconds from SDKs"
   homepage "https://microsandbox.dev"
-  version "0.8.6"
+  version "0.8.7"
   license "Apache-2.0"
 
   # libkrunfw ABI major used by the macOS dylib filename. On Linux the
@@ -14,7 +14,7 @@ class Microsandbox < Formula
   on_macos do
     on_arm do
       url "https://github.com/superradcompany/microsandbox/releases/download/v#{version}/microsandbox-darwin-aarch64.tar.gz"
-      sha256 "a90bae3a2708dc8cd0c400bccbaa0d701dddfd878658489c6e18c11991e223c9"
+      sha256 "1956b5435c507b37953a03042d4ef9b82a9874a7016432a893552cd927f8a37f"
     end
 
     on_intel do
@@ -25,12 +25,12 @@ class Microsandbox < Formula
   on_linux do
     on_arm do
       url "https://github.com/superradcompany/microsandbox/releases/download/v#{version}/microsandbox-linux-aarch64.tar.gz"
-      sha256 "3fe6a7b7330f87ba09d1010207a5ec9a1280c9629c4062950c1de2b310f92091"
+      sha256 "32df073f60645ba4be28b10beac30b47b6ea2d1511d42064efc9a49cdf7ead6d"
     end
 
     on_intel do
       url "https://github.com/superradcompany/microsandbox/releases/download/v#{version}/microsandbox-linux-x86_64.tar.gz"
-      sha256 "10e2fcf3b43a873d002d2aecb30c3ed1fe9a595ff3968df99598f04d7aa6fb76"
+      sha256 "7a7b6914f58bc0806585b128ce99b26088b2572a42be87531ef4424281b42572"
     end
   end
 
